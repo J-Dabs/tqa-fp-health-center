@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title }} | San Isidro Health Center</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header><h1>Barangay San Isidro Health Center</h1><span>Information System</span></header>
+  <main>{% block content %}{% endblock %}</main>
+  <footer>IT-TESTQUA31 Final Project &middot; Demo data only</footer>
+</body>
+</html>

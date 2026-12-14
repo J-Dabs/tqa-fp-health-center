@@ -1,0 +1,11 @@
+<link rel="stylesheet" href="wf.css"><div class="f"><div class="bar"><span>Screen 3: Medicine Inventory</span><span>Logged in: head01 (Administrator)</span></div><div class="body">
+<div class="warn">Low stock: Paracetamol 500 mg (12 left, reorder level 20) <span class="tag">REQ-F10</span></div>
+<table><tr><th>Medicine</th><th>Stock</th><th>Reorder level</th><th>Actions</th></tr>
+<tr><td>Paracetamol 500 mg</td><td>12</td><td>20</td><td>[Add stock] [Issue]</td></tr>
+<tr><td>Amoxicillin 500 mg</td><td>140</td><td>30</td><td>[Add stock] [Issue]</td></tr>
+<tr><td>ORS sachet</td><td>75</td><td>25</td><td>[Add stock] [Issue]</td></tr></table>
+<div class="row" style="margin-top:14px"><div><label>Issue quantity (1 to available stock) <span class="tag">REQ-F08</span></label><div class="in">e.g. 5</div><span class="btn">Issue medicine</span></div>
+<div><label>Add stock quantity (1 to 10000) <span class="tag">REQ-F09</span></label><div class="in">e.g. 100</div><span class="btn">Add stock</span></div></div>
+<div class="err">Insufficient stock. Stock was not changed <span class="tag">REQ-F08</span></div>
+<p style="font-size:12px">Add stock is for administrators only; health workers see Issue only and get 403 on stock pages <span class="tag">REQ-F03</span></p></div></div>
+<div class="req">Requirements covered: REQ-F03, REQ-F08, REQ-F09, REQ-F10</div>

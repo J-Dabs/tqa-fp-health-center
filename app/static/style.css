@@ -1,0 +1,7 @@
+body{font-family:Arial,Helvetica,sans-serif;margin:0;background:#f4f7fa;color:#1d2b3a}
+header{background:#1f3a5f;color:#fff;padding:18px 32px}
+header h1{margin:0;font-size:22px}header span{font-size:13px;opacity:.8}
+main{max-width:760px;margin:32px auto;padding:0 20px}
+.cards{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cards li{background:#fff;border:1px solid #cfd8e3;border-radius:8px;padding:18px}
+footer{text-align:center;font-size:12px;color:#667;padding:24px}

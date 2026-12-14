@@ -1,0 +1,21 @@
+digraph G {
+  rankdir=LR; fontname="Helvetica"; node [fontname="Helvetica", fontsize=11]; edge [fontname="Helvetica", fontsize=9];
+  HW [label="Health worker", shape=box, style="filled", fillcolor="#e8eef6"];
+  AD [label="Administrator", shape=box, style="filled", fillcolor="#e8eef6"];
+  subgraph cluster_sys { label="Barangay San Isidro Health Center System"; style=rounded; color="#1F3A5F";
+    UC1 [label="UC-01\nLog in", shape=ellipse, style=filled, fillcolor="#ffffcc"];
+    UC2 [label="UC-02\nRegister patient", shape=ellipse, style=filled, fillcolor="#ffffcc"];
+    UC3 [label="UC-03\nIssue medicine", shape=ellipse, style=filled, fillcolor="#ffffcc"];
+    U4 [label="Record visit", shape=ellipse];
+    U5 [label="Search patient", shape=ellipse];
+    U6 [label="Add medicine stock", shape=ellipse];
+    U7 [label="View low-stock warning", shape=ellipse];
+    U8 [label="View monthly report", shape=ellipse];
+  }
+  HW -> UC1; HW -> UC2; HW -> U4; HW -> U5; HW -> UC3;
+  AD -> UC1; AD -> U6; AD -> U7; AD -> U8;
+  UC2 -> UC1 [label="<<include>>", style=dashed];
+  UC3 -> UC1 [label="<<include>>", style=dashed];
+  U4 -> U5 [label="<<include>>", style=dashed];
+  UC3 -> U7 [label="<<extend>>", style=dashed, dir=back];
+}
